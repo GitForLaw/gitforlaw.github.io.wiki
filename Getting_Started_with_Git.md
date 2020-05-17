@@ -1,1 +1,1 @@
-We recommend you use the GitHub Desktop application.  [https://desktop.github.com/]
+We recommend you use the GitHub Desktop application.  https://desktop.github.com/
